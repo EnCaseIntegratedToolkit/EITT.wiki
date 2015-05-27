@@ -19,3 +19,12 @@ Below is a current list of OST tools that have already been integrated into the 
 9. Volatility for Linux
 10. Volatility for MAC
 
+# Who Created the EITT?
+
+The persons involve in the creation of this tool are:
+
+Mark Morgan, Principal Consultant, Guidance Software, West Coast Professional Services, Las Vegas, NV
+Zach Gomez, Consultant (EnScript Guru), Guidance Software, West Coast Professional Services, Pasadena, CA
+John Marsh, Principal Solutions Consultant, Guidance Software, San Francisco, CA.
+
+
