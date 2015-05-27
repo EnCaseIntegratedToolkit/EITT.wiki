@@ -1,5 +1,3 @@
 # Where is the EITT Going?
 
-I am always getting asked what is the future of this Enscript?  This has been a two year project for me getting the attention of upper management and convincing the appropriate people that these Enscripts are essential in Guidance Software moving in the right direction.  I am happy to say we have the right people at the helm and Guidance Software as a whole has a new approach to customer relations and putting the right product in their hands.  This is a huge change in philosophy which means we will be providing this tool in the Core Product of V7 in future releases.  Now understand not all these Enscripts in the EITT will go in the Core product so this tool will always be available to you as an "All in One" Enscript that you will be able to download and use.
-
-This tool is an ever evolving Enscript that we will be adding additional functionality to as well as EnScripts and scripts.  So please if you have any comments or suggestions on how to make this a better product please let me know. 
+Coming Soon
