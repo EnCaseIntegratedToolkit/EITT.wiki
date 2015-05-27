@@ -23,8 +23,8 @@ Below is a current list of OST tools that have already been integrated into the 
 
 The persons involved in the creation of this tool are:
 
-Mark Morgan, Principal Consultant, Guidance Software, West Coast Professional Services, Las Vegas, NV
-Zach Gomez, Consultant (EnScript Guru), Guidance Software, West Coast Professional Services, Pasadena, CA
-John Marsh, Principal Solutions Consultant, Guidance Software, San Francisco, CA.
+Mark Morgan, Principal Consultant, GSI, West Coast Professional Services, Las Vegas, NV
+Zach Gomez, Consultant (EnScript Guru), GSI, West Coast Professional Services, Pasadena, CA
+John Marsh, Principal Solutions Consultant, GSI, San Francisco, CA.
 
 
