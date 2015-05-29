@@ -4,7 +4,7 @@ The EnCase Integrated Threat Toolkit (EITT) is a GUI interface for some EnCase E
 
 Note: This product will not work with any EnCase version prior to V7.
 
-This tool can be setup and configured on most SEIM tools currently being used by a client. It is all dependent on the API functionality of the SEIM tool being used. It can also be setup as a manual launch from any desktop. There are a couple of ways to install this tool; first, it can be installed as a server instance meaning all the OST tools are placed on a server and the interface is launched from a user’s desktop. A service using port 8000 will establish communication between the server and the client. The second way is installing all the OST tools and the EITT interface on one machine. No matter which way is chosen the EITT can be integrated with the SEIM tool of chose.
+This tool can be setup and configured on most SEIM tools currently being used by a client. It is all dependent on the API functionality of the SEIM tool being used. It can also be setup as a manual launch from any desktop. There are a couple of ways to install this tool; first, it can be installed as a server instance meaning all the OST tools are placed on a server and the interface is launched from a user’s desktop. A service using port 8000 will establish communication between the server and the client. The second way is installing all the OST tools and the EITT interface on one machine. No matter which way is chosen the EITT can be integrated with the SEIM tool of your choice.  
 
 Below is a current list of OST tools that have already been integrated into the EITT:
 
