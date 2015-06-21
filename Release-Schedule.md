@@ -1,8 +1,9 @@
 # When will the EITT be released?
 
-I am anticipating having Phase I complete and tested and ready for download by the end of June 2015.
+The EITT is available for download at the EnCase App Central Store at https://www.guidancesoftware.com/appcentral/pages/product.aspx?cat=GuidanceSoftware&pid=180010181WS&k=eitt
 
-Look for my tweets:  @glfman55
+
+Please post to the forums any comments or suggestions.
 
 
 
